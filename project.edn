@@ -1,0 +1,22 @@
+{:name         io.lazy-cat/tools.project
+ :version      "0.1.{{ git/commits-count }}{{ version/pre-release }}"
+ :description  "A project management tool."
+ :license      "MIT"
+ :author       "Ilshat Sultanov <ilshat@sultanov.team>"
+ :contributors [{:name  "Ilshat Sultanov"
+                 :email "ilshat@sultanov.team"
+                 :url   "https://github.com/just-sultanov"}]
+ :homepage     "https://github.com/lazy-cat-io/tools.project#readme"
+ :repository   {:url "https://github.com/lazy-cat-io/tools.project"}
+ :bugs         {:url "https://github.com/lazy-cat-io/tools.project/issues"}
+ :keywords     [:clojure :project-management :project-management-tool]
+
+ :build        {:src-dirs      ["src/main/clojure"]
+                :resource-dirs ["src/main/resources"]
+                :target        "target"
+                :jar-file      "target/tools.project.jar"
+                :scm           {:url #ref [:repository :url]}}
+
+ :metadata     {:build/created-at        "{{ build/created-at }}"
+                :git/branch              "{{ git/branch }}"
+                :git/sha                 "{{ git/sha }}"}}
